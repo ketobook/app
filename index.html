@@ -130,7 +130,7 @@
 
         .hero-marketing {
             text-align: center;
-            margin-bottom: 20px;
+            margin-bottom: 18px;
         }
 
         .hero-marketing h2 {
@@ -149,60 +149,52 @@
             line-height: 1.6;
         }
 
-        /* PRZYCISKI POBIERANIA W HERO */
-        .store-actions {
+        /* IKONY SKLEPÓW W HERO */
+        .hero-badges {
             display: flex;
-            flex-direction: column;
-            gap: 12px;
-            margin-top: 4px;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 16px;
+            margin-top: 8px;
         }
 
-        .store-btn {
+        .badge-link {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            padding: 12px 18px;
-            border-radius: 8px;
-            font-family: 'Poppins', sans-serif;
-            font-size: 15px;
-            font-weight: 600;
             text-decoration: none;
-            transition: opacity 0.2s ease, transform 0.2s ease;
-            width: 100%;
+            transition: transform 0.2s ease, opacity 0.2s ease;
         }
 
-        .store-btn:hover {
-            opacity: 0.92;
-            transform: translateY(-1px);
+        .badge-link:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
         }
 
-        .store-btn--primary {
-            background-color: #849e4a;
-            color: #ffffff;
-        }
-
-        .store-btn--secondary {
-            background-color: #1a1a1a;
-            color: #ffffff;
+        .store-badge {
+            display: block;
+            height: 44px;
+            width: auto;
         }
 
         .store-note {
-            font-size: 13px;
+            font-size: 14px;
             color: #4a5d49;
-            line-height: 1.55;
-            margin: 12px 0 0 0;
+            line-height: 1.6;
+            margin: 14px 0 0 0;
             text-align: center;
         }
 
         .store-note a {
-            color: #1a1a1a;
-            font-weight: 600;
+            color: #849e4a;
+            font-weight: 700;
             text-decoration: underline;
             text-underline-offset: 3px;
         }
 
         .store-note a:hover {
-            color: #849e4a;
+            opacity: 0.8;
         }
 
         /* POZOSTAŁE SEKCJE */
@@ -280,40 +272,21 @@
             margin-top: 24px;
         }
 
-        .badge-link {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            text-decoration: none;
-            transition: transform 0.2s ease, opacity 0.2s ease;
-        }
-
-        .badge-link:hover {
-            transform: translateY(-2px);
-            opacity: 0.9;
-        }
-
-        .store-badge {
-            display: block;
-            height: 44px;
-            width: auto;
-        }
-
         .bottom-promo-note {
-            font-size: 13px;
+            font-size: 14px;
             color: #4a5d49;
             margin-top: 16px !important;
         }
 
         .bottom-promo-note a {
-            color: #1a1a1a;
-            font-weight: 600;
+            color: #849e4a;
+            font-weight: 700;
             text-decoration: underline;
             text-underline-offset: 3px;
         }
 
         .bottom-promo-note a:hover {
-            color: #849e4a;
+            opacity: 0.8;
         }
 
         .footer-links {
@@ -380,7 +353,7 @@
             
             .hero-marketing {
                 text-align: left;
-                margin-bottom: 20px;
+                margin-bottom: 18px;
             }
             
             .hero-marketing h2 {
@@ -391,15 +364,8 @@
                 font-size: 16px;
             }
 
-            .store-actions {
-                flex-direction: row;
-                gap: 12px;
-            }
-
-            .store-btn {
-                flex: 1;
-                font-size: 14px;
-                padding: 12px 14px;
+            .hero-badges {
+                justify-content: flex-start;
             }
 
             .store-note {
@@ -450,12 +416,16 @@
                 <div class="hero-content-inner">
                     <div class="hero-marketing">
                         <h2>Wszystkie przepisy w jednym miejscu. Twoje keto zawsze pod ręką.</h2>
-                        <p>Ketobook to polska aplikacja z przepisami keto i low-carb. Planuj posiłki, kontroluj makro, korzystaj z listy zakupów i dodawaj własne dania w jednym miejscu. Pobierz i przetestuj darmową wersję – na start czeka promocja na plan roczny: <strong>79,99 zł zamiast 129,99 zł</strong>.</p>
+                        <p>Ketobook to polska aplikacja z przepisami keto i low-carb. Planuj posiłki, kontroluj makro, korzystaj z listy zakupów i dodawaj własne dania w jednym miejscu. Pobierz i przetestuj darmową wersję – na start czeka na Ciebie promocja na plan roczny: <strong>79,99 zł zamiast 129,99 zł (50 zł taniej!)</strong>.</p>
                     </div>
 
-                    <div class="store-actions">
-                        <a href="#" class="store-btn store-btn--primary" target="_blank" rel="noopener noreferrer">Pobierz w Google Play</a>
-                        <a href="#" class="store-btn store-btn--secondary" target="_blank" rel="noopener noreferrer">Pobierz w App Store</a>
+                    <div class="hero-badges">
+                        <a href="#" class="badge-link" target="_blank" rel="noopener noreferrer" aria-label="Pobierz z Google Play">
+                            <img class="store-badge google" src="google-play-badge.svg" alt="Pobierz z Google Play">
+                        </a>
+                        <a href="#" class="badge-link" target="_blank" rel="noopener noreferrer" aria-label="Pobierz w App Store">
+                            <img class="store-badge app-store" src="app_store_badge_black.svg" alt="Pobierz w App Store">
+                        </a>
                     </div>
 
                     <p class="store-note">
@@ -499,7 +469,7 @@
         <section>
             <div class="download-bottom-box">
                 <h3>Zacznij swoje keto w aplikacji</h3>
-                <p>Pobierz darmową wersję Ketobooka na Androida lub iPhone’a i sprawdź w praktyce. Z okazji startu plan roczny dostępny jest w promocyjnej cenie <strong>79,99 zł zamiast 129,99 zł</strong>.</p>
+                <p>Pobierz darmową wersję Ketobooka na Androida lub iPhone’a i sprawdź w praktyce. Z okazji startu plan roczny dostępny jest w promocyjnej cenie <strong>79,99 zł zamiast 129,99 zł (50 zł taniej!)</strong>.</p>
                 
                 <div class="store-badges">
                     <a href="#" class="badge-link" target="_blank" rel="noopener noreferrer" aria-label="Pobierz z Google Play">
@@ -511,7 +481,7 @@
                 </div>
 
                 <p class="bottom-promo-note">
-                    Dla użytkowników iPhone’a zniżka na plan roczny aktywuje się przez <a href="#" target="_blank" rel="noopener noreferrer">specjalny link promocyjny</a>.
+                    Darmowy start w obu sklepach. Dla użytkowników iPhone’a zniżka na plan roczny aktywuje się przez <a href="#" target="_blank" rel="noopener noreferrer">specjalny link promocyjny</a>.
                 </p>
             </div>
         </section>
