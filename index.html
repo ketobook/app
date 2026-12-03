@@ -124,6 +124,10 @@
             justify-content: center;
         }
 
+        .hero-content-inner {
+            width: 100%;
+        }
+
         .hero-marketing {
             text-align: center;
             margin-bottom: 20px;
@@ -145,58 +149,60 @@
             line-height: 1.6;
         }
 
-        /* Formularz zapisu */
-        .newsletter-box {
-            background-color: #f4f4f4;
-            padding: 18px 16px;
-            border-radius: 12px;
-        }
-
-        .newsletter-box form {
+        /* PRZYCISKI POBIERANIA W HERO */
+        .store-actions {
             display: flex;
             flex-direction: column;
-            gap: 10px;
-            width: 100%;
+            gap: 12px;
+            margin-top: 4px;
         }
 
-        .newsletter-box input[type="email"] {
-            padding: 12px;
-            border: 2px solid #cbd5cb;
+        .store-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 18px;
             border-radius: 8px;
             font-family: 'Poppins', sans-serif;
-            font-size: 16px;
+            font-size: 15px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: opacity 0.2s ease, transform 0.2s ease;
             width: 100%;
-            box-sizing: border-box;
-            outline: none;
-            background-color: #ffffff;
-            color: #000000;
         }
 
-        .newsletter-box input[type="email"]::placeholder {
-            font-family: 'Poppins', sans-serif;
-            color: #7a8a79;
+        .store-btn:hover {
+            opacity: 0.92;
+            transform: translateY(-1px);
         }
 
-        .newsletter-box input.anti-bot {
-            display: none !important;
-        }
-
-        .newsletter-box button {
+        .store-btn--primary {
             background-color: #849e4a;
             color: #ffffff;
-            border: none;
-            padding: 12px;
-            border-radius: 8px;
-            font-family: 'Poppins', sans-serif;
-            font-size: 16px;
-            font-weight: 600;
-            cursor: pointer;
-            width: 100%;
-            transition: opacity 0.2s;
         }
 
-        .newsletter-box button:hover {
-            opacity: 0.9;
+        .store-btn--secondary {
+            background-color: #1a1a1a;
+            color: #ffffff;
+        }
+
+        .store-note {
+            font-size: 13px;
+            color: #4a5d49;
+            line-height: 1.55;
+            margin: 12px 0 0 0;
+            text-align: center;
+        }
+
+        .store-note a {
+            color: #1a1a1a;
+            font-weight: 600;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .store-note a:hover {
+            color: #849e4a;
         }
 
         /* POZOSTAŁE SEKCJE */
@@ -251,14 +257,14 @@
             margin: 0;
         }
 
-        /* SEKCJA PREMIERY */
-        .coming-soon-box {
+        /* SEKCJA POBIERANIA NA DOLE */
+        .download-bottom-box {
             text-align: center;
             max-width: 700px;
             margin: 0 auto;
         }
 
-        .coming-soon-box p {
+        .download-bottom-box p {
             font-size: 15px;
             color: #4a5d49;
             margin: 0 0 20px 0;
@@ -267,41 +273,47 @@
 
         .store-badges {
             display: flex;
+            flex-wrap: wrap;
             justify-content: center;
             align-items: center;
-            gap: 16px;
+            gap: 18px;
             margin-top: 24px;
         }
 
-        .badge-wrapper {
-            display: flex;
-            flex-direction: column;
+        .badge-link {
+            display: inline-flex;
             align-items: center;
-            gap: 6px;
+            justify-content: center;
+            text-decoration: none;
+            transition: transform 0.2s ease, opacity 0.2s ease;
+        }
+
+        .badge-link:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
         }
 
         .store-badge {
             display: block;
-            opacity: 0.55;
-            filter: grayscale(100%);
-            user-select: none;
-            pointer-events: none;
-        }
-
-        .store-badge.app-store {
-            height: 40px;
+            height: 44px;
             width: auto;
         }
 
-        .store-badge.google {
-            height: 40px;
-            width: auto;
+        .bottom-promo-note {
+            font-size: 13px;
+            color: #4a5d49;
+            margin-top: 16px !important;
         }
 
-        .badge-text {
-            font-size: 12px;
-            color: #888888;
-            font-weight: 500;
+        .bottom-promo-note a {
+            color: #1a1a1a;
+            font-weight: 600;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .bottom-promo-note a:hover {
+            color: #849e4a;
         }
 
         .footer-links {
@@ -362,13 +374,11 @@
                 width: 52%;
             }
 
-            /* REGUŁA DLA FORMULARZA */
-            .newsletter-box {
+            .hero-content-inner {
                 width: calc(100% - 35px);
             }
             
             .hero-marketing {
-                width: calc(100% - 35px); 
                 text-align: left;
                 margin-bottom: 20px;
             }
@@ -381,6 +391,21 @@
                 font-size: 16px;
             }
 
+            .store-actions {
+                flex-direction: row;
+                gap: 12px;
+            }
+
+            .store-btn {
+                flex: 1;
+                font-size: 14px;
+                padding: 12px 14px;
+            }
+
+            .store-note {
+                text-align: left;
+            }
+
             .features {
                 grid-template-columns: repeat(2, 1fr);
                 gap: 24px;
@@ -390,7 +415,7 @@
                 font-size: 1.15rem;
             }
 
-            .coming-soon-box p {
+            .download-bottom-box p {
                 font-size: 16px;
             }
         }
@@ -422,21 +447,20 @@
             </div>
             
             <div class="hero-content">
-                <div class="hero-marketing">
-                    <h2>Wszystkie przepisy w jednym miejscu. Twoje keto zawsze pod ręką.</h2>
-                    <p>Ketobook to polska aplikacja z przepisami keto i low-carb. Zapisuj i planuj posiłki, śledź makro i oszczędzaj czas. Zapisz się na listę oczekujących, odbierz darmowy e-book z przepisami i nie przegap premiery!</p>
-                </div>
+                <div class="hero-content-inner">
+                    <div class="hero-marketing">
+                        <h2>Wszystkie przepisy w jednym miejscu. Twoje keto zawsze pod ręką.</h2>
+                        <p>Ketobook to polska aplikacja z przepisami keto i low-carb. Planuj posiłki, kontroluj makro, korzystaj z listy zakupów i dodawaj własne dania w jednym miejscu. Pobierz i przetestuj darmową wersję – na start czeka promocja na plan roczny: <strong>79,99 zł zamiast 129,99 zł</strong>.</p>
+                    </div>
 
-                <div class="newsletter-box">
-                    <form action="https://5c6378f9.sibforms.com/serve/MUIFAF-QO5hQApyVSvJI0yf9xjMzcAy-3BjZ9JdgSF3EJ7CFH-vfw_aretLSR_RyXZ4ct3M7Me_xka-j3zWJ6_WjBHdfwdH4jLLUhAGQAUq07d2Bf3DTW5MKvuakwCVzz69L-G6xZ9EfLWYq17x44K5_pv3cuYhR1WMVSE9nIVRkmhEf6hROrqK9AWC5TsvlfoShRdZzd7c0ltwNiA==" method="POST">
-                        <input type="email" id="EMAIL" name="EMAIL" placeholder="Twój adres e-mail..." autocomplete="off" required>
-                        
-                        <input type="text" name="email_address_check" value="" class="anti-bot">
-                        <input type="hidden" name="locale" value="en">
-                        <input type="hidden" name="html_type" value="simple">
-                        
-                        <button type="submit">ODBIERZ E-BOOK NA START</button>
-                    </form>
+                    <div class="store-actions">
+                        <a href="#" class="store-btn store-btn--primary" target="_blank" rel="noopener noreferrer">Pobierz w Google Play</a>
+                        <a href="#" class="store-btn store-btn--secondary" target="_blank" rel="noopener noreferrer">Pobierz w App Store</a>
+                    </div>
+
+                    <p class="store-note">
+                        Darmowy start w obu sklepach. Dla użytkowników iPhone’a zniżka na plan roczny aktywuje się przez <a href="#" target="_blank" rel="noopener noreferrer">specjalny link promocyjny</a>.
+                    </p>
                 </div>
             </div>
         </div>
@@ -471,22 +495,24 @@
             </div>
         </section>
 
-        <!-- SEKCJA PREMIERY Z POLSKIMI BADGE'AMI -->
+        <!-- SEKCJA POBIERANIA NA DOLE -->
         <section>
-            <div class="coming-soon-box">
-                <h3>Premiera już za kilka chwil!</h3>
-                <p>Aplikacja Ketobook przechodzi obecnie ostatnie testy i optymalizacje, jak i weryfikację w sklepach. Oficjalna premiera odbędzie się już niebawem – osoby zapisane na listę oczekujących otrzymają powiadomienie o starcie w pierwszej kolejności.</p>
+            <div class="download-bottom-box">
+                <h3>Zacznij swoje keto w aplikacji</h3>
+                <p>Pobierz darmową wersję Ketobooka na Androida lub iPhone’a i sprawdź w praktyce. Z okazji startu plan roczny dostępny jest w promocyjnej cenie <strong>79,99 zł zamiast 129,99 zł</strong>.</p>
                 
                 <div class="store-badges">
-                    <div class="badge-wrapper">
+                    <a href="#" class="badge-link" target="_blank" rel="noopener noreferrer" aria-label="Pobierz z Google Play">
+                        <img class="store-badge google" src="google-play-badge.svg" alt="Pobierz z Google Play">
+                    </a>
+                    <a href="#" class="badge-link" target="_blank" rel="noopener noreferrer" aria-label="Pobierz w App Store">
                         <img class="store-badge app-store" src="app_store_badge_black.svg" alt="Pobierz w App Store">
-                        <span class="badge-text">Dostępne wkrótce</span>
-                    </div>
-                    <div class="badge-wrapper">
-                        <img class="store-badge google" src="google-play-badge.svg" alt="POBIERZ Z Google Play">
-                        <span class="badge-text">Dostępne wkrótce</span>
-                    </div>
+                    </a>
                 </div>
+
+                <p class="bottom-promo-note">
+                    Dla użytkowników iPhone’a zniżka na plan roczny aktywuje się przez <a href="#" target="_blank" rel="noopener noreferrer">specjalny link promocyjny</a>.
+                </p>
             </div>
         </section>
 
