@@ -249,6 +249,62 @@
             margin: 0;
         }
 
+        /* SEKCJA WIDEO / ZAŚLEPKA */
+        .video-section-box {
+            max-width: 820px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .video-section-box p {
+            font-size: 15px;
+            color: #4a5d49;
+            margin: 0 0 22px 0;
+            line-height: 1.6;
+        }
+
+        .video-embed-wrapper {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border-radius: 16px;
+            overflow: hidden;
+            background: #f7f9f6;
+            border: 1px dashed #c8d3c2;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+        }
+
+        .video-embed-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+        }
+
+        .video-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            text-align: center;
+            color: #4a5d49;
+        }
+
+        .video-placeholder strong {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 6px;
+        }
+
+        .video-placeholder span {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
         /* SEKCJA POBIERANIA NA DOLE */
         .download-bottom-box {
             text-align: center;
@@ -381,6 +437,10 @@
                 font-size: 1.15rem;
             }
 
+            .video-section-box p {
+                font-size: 16px;
+            }
+
             .download-bottom-box p {
                 font-size: 16px;
             }
@@ -465,6 +525,27 @@
                 <div class="feature">
                     <h4>🍳 Różnorodne menu</h4>
                     <p>Odkryj sprawdzone przepisy stworzone z myślą o smacznym i urozmaiconym stylu życia keto oraz low-carb. Baza dań będzie regularnie powiększana.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKCJA WIDEO (ZAŚLEPKA DO UZUPEŁNIENIA PRZED PREMIERĄ) -->
+        <section>
+            <div class="video-section-box">
+                <h3>Zobacz Ketobooka w akcji</h3>
+                <p>Krótki przewodnik po najważniejszych funkcjach aplikacji – szybko sprawdzisz, jak działa planowanie posiłków, makro i lista zakupów.</p>
+
+                <div class="video-embed-wrapper">
+                    <!-- 
+                        TODO: W dniu premiery wklej tu kod <iframe> z YouTube (Udostępnij -> Osadź)
+                        i usuń poniższy blok <div class="video-placeholder">...</div>.
+                        Przykład:
+                        <iframe src="https://www.youtube.com/embed/TWOJE_ID_FILMU" title="Ketobook - przewodnik po aplikacji" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    -->
+                    <div class="video-placeholder">
+                        <strong>Filmik instruktażowy w przygotowaniu</strong>
+                        <span>Tu wkrótce pojawi się odtwarzacz wideo z YouTube.</span>
+                    </div>
                 </div>
             </div>
         </section>
